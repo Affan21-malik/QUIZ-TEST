@@ -1,4 +1,4 @@
-import Quiz from "./Components/Quiz/Quiz";
+import Quiz from "./components/Quiz/Quiz";
 
 function App() {
   return (
