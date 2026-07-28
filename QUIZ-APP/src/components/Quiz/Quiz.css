@@ -69,13 +69,13 @@
 }
 
 .correct {
-  background: #d1fae5;
+  background: #32e835;
   border-color: #10b981;
 }
 
-.wrong {
-  background: #fee2e2;
-  border-color: #ef4444;
+.Wrong {
+  background: #ec3131;
+  border-color: #f51818ef;
 }
 
 @media (max-width: 768px) {
