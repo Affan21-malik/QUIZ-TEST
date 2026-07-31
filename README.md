@@ -1,8 +1,8 @@
 # Quiz App
 
-Built with React.js + Vite
-Interactive Multiple Choice Quiz
-Instant Answer Validation
-Score Tracking
-Reset Quiz Functionality
-Responsive UI
+1. Built with React.js + Vite
+2. Interactive Multiple Choice Quiz
+3. Instant Answer Validation
+4. Score Tracking
+5. Reset Quiz Functionality
+6. Responsive UI
