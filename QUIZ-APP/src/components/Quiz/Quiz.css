@@ -41,7 +41,8 @@
   transition: 0.3s;
 }
 
-.container ul li:hover {
+  /* ye ul li smjhna  h kya mtlb h eska ok  */
+.container ul li:hover:not(.correct):not(.Wrong) {
   background: #f5f5f5;
 }
 
